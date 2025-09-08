@@ -1,0 +1,83 @@
+
+    h1 {
+       color: #06bdfa;
+      font-size: 300%;
+      font-family: Arial, Verdana, sans-serif;
+      text-align: center;
+ align-items: first baseline;
+    }
+    p {
+      padding-left: 20px;
+      font-size: 150%;
+    }
+ .test3{
+  text-align: center; /* Центрирование */
+}
+
+.page-btn {
+  display: inline-block;
+  padding: 8px 11px;
+  margin: 0 5px;
+  background-color: #111212;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.page-btn:hover {
+  background-color: #0056b3;
+}
+.fade-in-text {
+  opacity: 0; /* изначально невидимый */
+  animation: fadeIn 4s ease-in forwards; /* анимация запускается один раз */
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+  h2 {
+       color: #02b3f3;
+      font-size: 100%;
+      font-family: Arial, Verdana, sans-serif;
+      text-align: left;
+    }
+    h3 {
+       color: #02b3f3;
+      font-size: 100%;
+      font-family: Arial, Verdana, sans-serif;
+      text-align: center;
+    }
+h4 {
+       color: #111314;
+      font-size: 100%;
+      font-family: Arial, Verdana, sans-serif;
+      text-align: center;
+    }
+    <style>
+  header {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .logo {
+    width: 250px;
+    height: 120px;
+    margin-top: -120px;
+  }
+</style>
+<style>
+    /* Контейнер */
+    .logo-container {
+     longinest: 100%;
+      display: flex;            /* выстраиваем элементы в строку */
+      align-items: first baseline;   /* вертикальное выравнивание по центру */
+      gap: 100px;                /* расстояние между логотипом и текстом */
+      padding: 100px;
+      background: #f4f4f4;
+    }
+    </style>
